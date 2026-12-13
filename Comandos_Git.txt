@@ -1,9 +1,10 @@
-git init .
+git init . # inicializar 
 
-git status 
+git status # vai fazer um diagnostico 
 
-git add . 
+git add . # prepara a pasta para receber o commit 
 
-git commit -m ""
+git commit -m "" # vai salvar as alterações
 
-git log 
+git log # histórico do commit
+
