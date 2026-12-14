@@ -8,3 +8,12 @@ git commit -m "" # vai salvar as alterações
 
 git log # histórico do commit
 
+git branch #ver as branch
+
+git checkout #trocar a branch
+
+git checkout -b #criar branch
+
+git branch -m #renomear
+
+git branch -D #apagar
