@@ -17,3 +17,11 @@ git checkout -b #criar branch
 git branch -m #renomear
 
 git branch -D #apagar
+
+git remote add origin "nome da repo" # mandar do git para github
+
+git pull origin "nome da branch" # mandar do github para o Terminal
+
+git merge "branch" # passar de arquivo de uma branch para outra
+
+git push origin #envia os arquivos do local para o github
