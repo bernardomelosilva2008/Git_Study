@@ -1,0 +1,11 @@
+ls #mostrar os arquivos 
+
+pwd #mostrar o caminho 
+ 
+rm #apagar
+
+touch # criar
+
+cd # criar comando bash
+
+cat # oq ta detro do arquivo
